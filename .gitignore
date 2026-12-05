@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.DS_Store
+/assets/
+/media/
+/models/
+/fonts/
+/badges/
+/logo.jpg
+/logo.png
+/favicon-32.png
+/favicon.svg
+/apple-touch-icon.png

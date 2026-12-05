@@ -1,0 +1,1 @@
+import{b as t}from"../patriot.js";import"../booking.js";import"../pixel-reveal.js";import"../tournaments-data.js";import"../lightmaps.js";import"../coaches-data.js";import"../systems.js";function l(r){return t(r,{memorial:!0})}export{l as default};
