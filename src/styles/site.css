@@ -4,6 +4,34 @@
 .nav .nav__logo,.nav .nav__logo:hover,.nav.is-solid .nav__logo{height:auto!important;padding:0!important;background:transparent!important;box-shadow:none!important;overflow:visible;align-self:start;margin-top:6px}
 .nav .nav__logo .logo-img{--h:110px!important;width:var(--h)!important;height:var(--h)!important;margin:0!important;filter:drop-shadow(0 6px 14px rgba(0,0,0,.35))}
 .nav.is-solid .nav__logo .logo-img{--h:84px!important}
-@media (max-width:640px){.nav .nav__logo .logo-img{--h:80px!important}.nav.is-solid .nav__logo .logo-img{--h:64px!important}}
+@media (max-width:640px){.nav .nav__logo .logo-img{--h:68px!important}.nav.is-solid .nav__logo .logo-img{--h:54px!important}}
 .nav .nav__logo .logo-img{transition:width .4s var(--ease-out),height .4s var(--ease-out),transform var(--dur-2) var(--ease-spring)}
 .bigmark__img{display:block;margin:0 auto;width:min(46vw,420px);height:auto;opacity:.9}
+
+/* Mobile-only responsive polish (desktop >640px untouched) */
+@media (max-width:640px){
+  html,body{overflow-x:clip}
+  .nav{padding:0 10px;column-gap:6px}
+  .nav__side{gap:4px}
+  .burger{padding:0 10px;gap:6px;font-size:13px}
+  .nav__book{padding:0 10px;font-size:13px}
+  .icon-btn{width:var(--plate-h);padding:0}
+  .hero__tag--c{top:88px;width:90%;font-size:11px}
+  .hero__title{font-size:clamp(44px,13.5vw,72px);margin-left:0}
+  .hero__content{gap:20px;bottom:max(20px,env(safe-area-inset-bottom,16px))}
+  .hero__facts{flex-wrap:wrap;gap:14px 20px}
+  .page-hero{padding-top:calc(var(--bar-h) + 56px)}
+  .cx,.mhero,.cal-section{padding-top:calc(var(--bar-h) + 52px)}
+  .cx__big{font-size:clamp(20px,6.2vw,32px);white-space:normal;overflow-wrap:anywhere}
+  .cxd__tabs,.cxf__tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .club__note{overflow-wrap:break-word}
+  .cta__title{font-size:clamp(44px,13vw,76px)}
+  .bigmark__img{width:min(62vw,240px)}
+  .cssda{transform:scale(.8);transform-origin:right center}
+}
+@media (max-width:420px){
+  .nav .nav__logo .logo-img{--h:58px!important}
+  .nav.is-solid .nav__logo .logo-img{--h:46px!important}
+  .burger,.nav__book{padding:0 8px;font-size:12px}
+  .hero__tag--c{top:78px}
+}
